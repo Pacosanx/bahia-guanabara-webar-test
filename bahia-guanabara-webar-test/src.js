@@ -118,7 +118,7 @@ async function start() {
     const settings = track && track.getSettings ? track.getSettings() : {};
     note(`Câmera: ${settings.width} x ${settings.height}`);
     await updateRenderSize();
-    showHint('Aponte a câmera para a página da revista');
+    showHint('Aponte a câmera para a imagem da revista');
     note('Lens iniciada.');
   } catch (error) {
     fail('Não foi possível abrir a experiência.', error);
